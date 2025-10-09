@@ -1,0 +1,6 @@
+@ToDoList_Assignment3_HostAddress = http://localhost:5000
+
+GET {{ToDoList_Assignment3_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
